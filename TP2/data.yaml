@@ -1,0 +1,11 @@
+path: dataset
+train: train/images
+val: val/images
+
+nc: 5
+names:
+  0: Book
+  1: A-sign
+  2: Plushy
+  3: Headphones
+  4: M&M's

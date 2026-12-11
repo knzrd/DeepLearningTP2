@@ -1,0 +1,20 @@
+# Environnement virtuel
+env_yolo/
+.venv/
+venv/
+
+# Bibliothèque Ultralytics
+TP2/ultralytics/
+
+# Archives
+*.zip
+
+# Fichiers temporaires
+__pycache__/
+*.pyc
+*.cache
+.ipynb_checkpoints/
+
+# Configuration locale
+.vscode/
+.env
